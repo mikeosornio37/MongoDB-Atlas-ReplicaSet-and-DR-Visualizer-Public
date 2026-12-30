@@ -20,9 +20,10 @@ No hay nada que instalar. La página está en un solo archivo y solo necesita in
 ### Recorrido sugerido
 
 1. **Replica set:** repasa la teoría y arma un clúster de 3, 5 o 7 nodos electables en una, dos o tres regiones de Azure, AWS o GCP. Incluye escenas como la caída del primario, la pérdida de mayoría, un rolling upgrade y el escalado en línea.
-2. **Las tres topologías de DR:** sigue los pasos numerados de cada una.
-   - 5 nodos en 3 regiones
-   - 5 nodos + 1 read-only en 2 regiones
+2. **Las cuatro topologías de DR:** elige un escenario y sigue los pasos numerados de cada una.
+   - 5 nodos en 3 regiones (2+2+1)
+   - 3 nodos en 2 regiones (2+1)
+   - 5 nodos en 2 regiones (3+2)
    - 2 clústeres replicados
 3. **Comparativa:** marca las prioridades del negocio y revisa qué topología las cumple mejor.
 
@@ -30,6 +31,8 @@ No hay nada que instalar. La página está en un solo archivo y solo necesita in
 
 | Acción | Qué hace |
 | --- | --- |
+| Escenario | **Caída real** tira la región primaria. **Ejercicio controlado** mueve producción a DR con las dos regiones disponibles. **Prueba aislada** solo aplica a los 2 clústeres |
+| Read-only en DR | En las opciones de dos regiones, agrega 2 nodos read-only para comparar |
 | Clic en un nodo | Lo deja no disponible o lo recupera |
 | Tirar o recuperar región | Simula una caída regional completa |
 | Clic en el nombre de una región | Permite elegir otra región o proveedor |
@@ -67,9 +70,10 @@ There is nothing to install. The page is a single file and only needs internet a
 ### Suggested walkthrough
 
 1. **Replica set:** review the theory and build a cluster with 3, 5 or 7 electable nodes across one, two or three Azure, AWS or GCP regions. Scenes include losing the primary, losing the majority, a rolling upgrade and online scaling.
-2. **The three DR topologies:** follow the numbered steps in each one.
-   - 5 nodes in 3 regions
-   - 5 nodes + 1 read-only in 2 regions
+2. **The four DR topologies:** choose a scenario and follow the numbered steps in each one.
+   - 5 nodes in 3 regions (2+2+1)
+   - 3 nodes in 2 regions (2+1)
+   - 5 nodes in 2 regions (3+2)
    - 2 replicated clusters
 3. **Comparison:** select the business priorities and see which topology meets them best.
 
@@ -77,6 +81,8 @@ There is nothing to install. The page is a single file and only needs internet a
 
 | Action | What it does |
 | --- | --- |
+| Scenario | **Real outage** takes down the primary region. **Controlled drill** moves production to DR with both regions available. **Isolated test** only applies to the 2 clusters |
+| Read-only in DR | In the two-region options, adds 2 read-only nodes for comparison |
 | Click a node | Makes it unavailable or recovers it |
 | Take down or recover a region | Simulates a full regional outage |
 | Click a region name | Lets you choose another region or provider |
@@ -114,9 +120,10 @@ Não há nada para instalar. A página é um único arquivo e só precisa de int
 ### Roteiro sugerido
 
 1. **Replica set:** revise a teoria e monte um cluster de 3, 5 ou 7 nós elegíveis em uma, duas ou três regiões do Azure, AWS ou GCP. Inclui cenas como a queda do primário, a perda da maioria, um rolling upgrade e a escalabilidade online.
-2. **As três topologias de DR:** siga os passos numerados de cada uma.
-   - 5 nós em 3 regiões
-   - 5 nós + 1 read-only em 2 regiões
+2. **As quatro topologias de DR:** escolha um cenário e siga os passos numerados de cada uma.
+   - 5 nós em 3 regiões (2+2+1)
+   - 3 nós em 2 regiões (2+1)
+   - 5 nós em 2 regiões (3+2)
    - 2 clusters replicados
 3. **Comparativo:** marque as prioridades do negócio e veja qual topologia as atende melhor.
 
@@ -124,6 +131,8 @@ Não há nada para instalar. A página é um único arquivo e só precisa de int
 
 | Ação | O que faz |
 | --- | --- |
+| Cenário | **Queda real** derruba a região primária. **Exercício controlado** move a produção para DR com as duas regiões disponíveis. **Teste isolado** só se aplica aos 2 clusters |
+| Read-only em DR | Nas opções de duas regiões, adiciona 2 nós read-only para comparar |
 | Clicar em um nó | Deixa o nó indisponível ou o recupera |
 | Derrubar ou recuperar região | Simula uma queda regional completa |
 | Clicar no nome de uma região | Permite escolher outra região ou provedor |
